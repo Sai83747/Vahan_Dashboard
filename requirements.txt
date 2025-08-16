@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+webdriver-manager
+selenium
+playwright
+lxml
+html5lib
+beautifulsoup4
+openpyxl
